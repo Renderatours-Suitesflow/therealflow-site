@@ -1,0 +1,35 @@
+{
+  "title": "Texas Data Centers Could Use 8 Times More Power by 2030: What It Means for Homes",
+  "seoTitle": "Texas Data Centers: 8X More Power by 2030",
+  "description": "ERCOT says Texas data centers could go from 9,500 MW to almost 78,000 MW by 2030. What that means for power, water and the electricity bill of homeowners.",
+  "answer": "According to ERCOT, the Texas grid operator, data centers in Texas use about 9,500 megawatts today and could reach almost 78,000 megawatts by 2030, about eight times more. One 100 megawatt data center uses the power of 100,000 homes. That demand shares the grid and water supply with homeowners, and it is part of why electricity bills are rising.",
+  "keywords": [
+    "Texas data center power demand",
+    "ERCOT data centers 2030",
+    "data centers electricity bills",
+    "data center water use Texas"
+  ],
+  "body": "If you want to see why data centers matter to homeowners, look at Texas. The numbers there show how fast this demand is growing and who shares the load.\n\n## How much power do Texas data centers use?\n\nAs reported by ERCOT, the operator of the Texas grid:\n\n- Data centers in Texas use about **9,500 megawatts** today.\n- That could reach almost **78,000 megawatts by 2030**.\n- That is roughly **eight times more** in a few years.\n\nTo make it concrete, one large data center of 100 megawatts uses the same electricity as 100,000 homes.\n\n## What about water?\n\nPower is only half of it. A large data center can use up to 5 million gallons of water a day. That is the water of a town of 50,000 people, drawn in a state where water is already a real concern.\n\n## Who pays the bill?\n\nElectricity prices in the US have already gone up about 32% in five years. Data centers are not the only reason, and it would not be fair to say they are. But they are part of the story, because they draw from the same grid that powers your home.\n\n## Why this matters when you buy a home\n\nA growing data center industry needs land near power lines and water, often close to where people live. In my opinion, that is why the FCC approval for up to 1 million SpaceX data center satellites is real estate news: every data center that goes to orbit is one that does not compete with homes for power, water and land. Before buying, especially off-plan, check what large projects are planned near the site. The rendering will show you the pool and the lobby. It will not show you the new substation down the road.\n\nWatch or listen to the full episode at [/podcast/off-plan-data-centers-go-to-space/](/podcast/off-plan-data-centers-go-to-space/).",
+  "takeaways": [
+    "ERCOT reports Texas data centers use about 9,500 megawatts today.",
+    "That demand could reach almost 78,000 megawatts by 2030, about eight times more.",
+    "A 100 megawatt data center uses as much electricity as 100,000 homes.",
+    "US electricity prices rose about 32% in five years, and data centers are part of the reason."
+  ],
+  "faq": [
+    [
+      "How much electricity do data centers use in Texas?",
+      "About 9,500 megawatts today according to ERCOT, with a forecast of almost 78,000 megawatts by 2030."
+    ],
+    [
+      "Are data centers raising electricity bills?",
+      "They are one factor among several. US electricity prices rose about 32% in five years, and data centers draw from the same grid as homes."
+    ],
+    [
+      "How much water does a data center use?",
+      "A large data center can use up to 5 million gallons of water a day, about what a town of 50,000 people uses."
+    ]
+  ],
+  "written": "2026-12-04",
+  "source": "podcast transcript"
+}

@@ -1,0 +1,35 @@
+{
+  "title": "SpaceX Approved for 1 Million Data Centers in Space: What the FCC Said Yes To",
+  "seoTitle": "What the FCC Approved: 1 Million SpaceX Data Centers",
+  "description": "The FCC approved up to 1 million SpaceX data center satellites. What the approval covers, why orbit suits AI computing, and the conditions attached.",
+  "answer": "On November 25, 2026 the FCC approved a SpaceX plan for up to 1 million satellites, each a small AI computing module flying 500 to 1,000 kilometers up. At the start of 2026 fewer than 70,000 satellites orbited Earth in total. The approval comes with long deadlines, and real engineering and objections remain.",
+  "keywords": [
+    "SpaceX data centers in space",
+    "FCC approves 1 million satellites",
+    "orbital data centers",
+    "AI data center satellites"
+  ],
+  "body": "Most people saw this headline as tech news. I see it as a real estate story, but first it helps to be clear on what was actually approved, because the number is hard to picture.\n\n## What exactly was approved?\n\nOn November 25, 2026, the FCC, the US agency that decides what goes into orbit, approved a SpaceX plan for up to 1 million satellites (FCC DA 26-1273). Each one is a computing module running AI, between 500 and 1,000 kilometers above us. At the start of this year there were fewer than 70,000 satellites around the Earth, all of them together. So this is not a small step. It is a different scale.\n\n## Why does orbit make sense for AI computing?\n\nA data center needs three things in large amounts: energy, cooling and land. In the right orbit:\n\n1. The sun almost never sets, so there is power without clouds, night or a grid.\n2. The background of space is around minus 455 degrees Fahrenheit.\n3. There is no land to buy and no water to use.\n\nIt is not that simple. With no air, heat cannot blow away. It must leave by radiation through large panels, and engineers still have work to do.\n\n## What conditions come with the approval?\n\nThis is not tomorrow. As I read the approval, SpaceX has about 7 years to start and 14 years to complete the constellation. Amazon and astronomers are against it, and questions about space debris and light in the night sky are still open. My opinion is that AI demand will not wait. We can talk all day about science fiction robots, but AI is going into every process of our lives, so data centers will be built somewhere. The question is where, and that is why this approval matters for the homes we buy and the projects developers plan.\n\nWatch or listen to the full episode at [/podcast/off-plan-data-centers-go-to-space/](/podcast/off-plan-data-centers-go-to-space/).",
+  "takeaways": [
+    "The FCC approved up to 1 million SpaceX data center satellites on November 25, 2026.",
+    "Fewer than 70,000 satellites orbited Earth at the start of 2026.",
+    "Orbit offers near constant sunlight and no water use, but cooling by radiation is still hard.",
+    "The approval has long deadlines and faces objections from Amazon and astronomers."
+  ],
+  "faq": [
+    [
+      "How many satellites did the FCC approve for SpaceX?",
+      "Up to 1 million satellites that work as small AI data centers, approved on November 25, 2026."
+    ],
+    [
+      "How high will SpaceX data center satellites fly?",
+      "Between about 500 and 1,000 kilometers above the Earth."
+    ],
+    [
+      "When will data centers in space be running?",
+      "Not soon. The approval gives SpaceX years to start launching and about 14 years to complete the full constellation."
+    ]
+  ],
+  "written": "2026-12-04",
+  "source": "podcast transcript"
+}

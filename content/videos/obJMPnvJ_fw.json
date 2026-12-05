@@ -1,0 +1,35 @@
+{
+  "title": "Data Centers on Earth vs in Space: Power, Water, Land and Neighbors Compared",
+  "seoTitle": "Data Centers on Earth vs in Space, Side by Side",
+  "description": "Data centers on Earth vs in space compared: power, water, land and neighbors. Why moving them to orbit is a simple choice for the people living nearby.",
+  "answer": "Compared side by side, an Earth data center draws power from the same grid as your home, can use up to 5 million gallons of water a day and needs hundreds of acres, often near homes. A data center in orbit runs on the sun, uses no water, takes no land and has no neighbors. For the people living nearby, the choice is simple.",
+  "keywords": [
+    "data centers Earth vs space",
+    "data center water use",
+    "data center land use",
+    "space data centers pros and cons"
+  ],
+  "body": "After the FCC approved up to 1 million SpaceX data center satellites, the most useful thing I can do is put the two options next to each other, apples with apples, and let you decide.\n\n## How do the two options compare?\n\n| | On Earth | In space |\n| --- | --- | --- |\n| Energy | The same grid that powers your home | The sun |\n| Water | Up to 5 million gallons a day | Zero |\n| Land | Hundreds of acres, maybe next to you | Zero |\n| Neighbors | Thousands of homes around | Nobody |\n\n## Why the water and power lines matter most\n\nOne large data center of 100 megawatts uses the same electricity as 100,000 homes. Up to 5 million gallons of water a day is what a town of 50,000 people uses. When that demand sits on the same grid and the same water supply as your neighborhood, you share the load and, in part, the bill.\n\n## What space still has to solve\n\nTo be fair to the Earth side, orbit is not easy. There is no air up there, so heat cannot blow away. It has to be pushed out by radiation through very large panels. The approval also comes with long deadlines, and there are open questions about debris and light in the night sky.\n\n## The garbage dump question\n\nIn my opinion this is like asking where to put the garbage dump: just outside the city walls, or somewhere close to Jupiter. AI is going into every part of our lives, so the data centers will be built. If they go up, the land, the water and the power stay down here with people. Which would you pick?\n\nWatch or listen to the full episode at [/podcast/off-plan-data-centers-go-to-space/](/podcast/off-plan-data-centers-go-to-space/).",
+  "takeaways": [
+    "An Earth data center shares the grid with nearby homes, while a space data center runs on the sun.",
+    "A large data center can use up to 5 million gallons of water a day, the use of a town of 50,000.",
+    "A data center in orbit needs no land and has no neighbors.",
+    "Cooling in space is still an engineering problem, because heat must leave by radiation."
+  ],
+  "faq": [
+    [
+      "Do data centers use a lot of water?",
+      "A large data center can use up to 5 million gallons of water a day, about what a town of 50,000 people uses."
+    ],
+    [
+      "Are data centers in space better for the environment on Earth?",
+      "They would use no water and no land on Earth and run on solar power, though cooling, debris and night sky concerns remain open."
+    ],
+    [
+      "Why not just build data centers far from homes?",
+      "Many are built near existing grids and towns, which puts their power, water and land use close to where people live."
+    ]
+  ],
+  "written": "2026-12-04",
+  "source": "podcast transcript"
+}
