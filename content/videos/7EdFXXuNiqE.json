@@ -1,0 +1,41 @@
+{
+  "title": "1 Million Satellites That Are Data Centers: How Computing in Orbit Works",
+  "seoTitle": "1 Million Satellites as Data Centers: How It Works",
+  "description": "The FCC approved up to 1 million SpaceX satellites that each run AI. What a data center satellite is, why orbit helps, and the cooling problem left.",
+  "answer": "A data center satellite is a small computer module that runs AI while it orbits 500 to 1,000 kilometers above the Earth. In the right orbit it gets sunlight almost all the time, needs no land and uses no water. The hard part is heat: with no air, it must shed heat by radiation through large panels.",
+  "keywords": [
+    "data center satellites",
+    "SpaceX Starmind",
+    "AI computing in orbit",
+    "how space data centers are cooled",
+    "FCC 1 million satellites"
+  ],
+  "body": "When people hear that the FCC approved up to 1 million SpaceX satellites, they picture the internet satellites they already know. These are different. Every one of them is meant to be a small piece of a data center, flying over our heads. In this clip I focus on one simple question: how can a satellite do the job of a building full of servers?\n\n## What is a data center satellite?\n\nThe plan SpaceX calls Starmind puts computing modules in orbit, each one running AI, between 500 and 1,000 kilometers up. Instead of one giant warehouse on the ground, the computing is spread across a very large number of small machines in the sky. That is why the number is so big. It is not a few more satellites. It is a different world up there.\n\n## Why orbit solves the power problem\n\nA data center on the ground fights for three things: electricity, cooling and land. In the right orbit, two of those get much easier:\n\n- **Power.** The sun almost never sets. No clouds, no night, no grid to plug into.\n- **Land and water.** There is no lot to buy and not one gallon of water to use.\n\n## The cooling problem that is not solved yet\n\nHere is the honest part. Space is extremely cold, around minus 455 degrees Fahrenheit in the background. But cold is not the same as cooling. On Earth, air and water carry heat away from the machines. In space there is no air, so heat cannot blow away. It has to leave by radiation, through very large panels. Engineers still have real work to do here, and that is one reason this will not happen overnight.\n\n## Why I care about this as a real estate person\n\nIn my opinion, AI is going into every part of our lives, so the computing will be built somewhere. Every server that goes up there is a server that does not sit on land next to someone's home. That is the bigger story, and I cover it in the full episode at [/podcast/off-plan-data-centers-go-to-space/](/podcast/off-plan-data-centers-go-to-space/).",
+  "takeaways": [
+    "Each of the approved satellites is meant to be a small AI computing module, not an internet relay.",
+    "They would fly between 500 and 1,000 kilometers above the Earth.",
+    "In the right orbit there is sunlight almost all the time, no land to buy and no water to use.",
+    "Cooling is the open problem: with no air, heat must leave by radiation through large panels.",
+    "Computing in orbit means fewer server buildings competing with homes for land, power and water."
+  ],
+  "faq": [
+    [
+      "What is SpaceX Starmind?",
+      "It is the SpaceX plan for up to 1 million satellites that each work as a small AI data center, flying between 500 and 1,000 kilometers above the Earth."
+    ],
+    [
+      "Do data centers in space use water?",
+      "No. On the ground a large data center can use millions of gallons of water a day, but in orbit there is no water used for cooling at all."
+    ],
+    [
+      "How do you cool servers in space?",
+      "There is no air to carry heat away, so the heat has to leave by radiation through large panels. This is still one of the main engineering challenges."
+    ],
+    [
+      "Why put data centers in orbit instead of on the ground?",
+      "In the right orbit the sun almost never sets, so there is steady power with no grid, and there is no land or water to compete for with nearby homes."
+    ]
+  ],
+  "written": "2026-12-06",
+  "source": "podcast transcript"
+}
