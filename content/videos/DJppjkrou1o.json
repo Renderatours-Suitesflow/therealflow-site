@@ -1,0 +1,35 @@
+{
+  "title": "The Game Tech Already Inside Sales Galleries, and Why It Stays There",
+  "seoTitle": "Game Tech in Sales Galleries: Why It Stays in One Room",
+  "description": "Game engines and digital twins already run in sales galleries, like DAMAC's in Dubai. Why that realism stays in one room while buyers get a PDF.",
+  "answer": "Game engine technology is already used in real estate. Many sales galleries run digital twins on engines like Unreal, such as DAMAC in Dubai, on touchscreens. But these setups need powerful local computers, large installations and synchronized servers, so the realism lives in one room, while most buyers abroad only receive a PDF.",
+  "keywords": [
+    "digital twin sales gallery",
+    "Unreal Engine real estate",
+    "DAMAC digital twin",
+    "off-plan buyer PDF"
+  ],
+  "body": "Here is a part most people do not know. The same technology behind modern video games is already in real estate.\n\n## Game engines are already in the gallery\n\nMany sales galleries today run their presentations on game engines like Unreal. DAMAC in Dubai, for example, has a digital twin of a project running on a touchscreen in its gallery. The presentation is beautiful. You can move around the project and see it in a way a brochure never shows.\n\n## Why it stays in one room\n\nLook at what it takes to run:\n\n- local computers with very powerful hardware\n- installations of many gigabytes\n- servers kept in sync behind the screens\n\nIn my experience, one of these stations can cost tens of thousands of dollars. So the realism exists, but it is fixed to a single place: the sales gallery.\n\n## Where the buyer actually is\n\nThe problem is that the buyer is not always in that room. He might be in Toronto, in Dubai, in Sao Paulo or in Milan. He is often on his phone at 10 PM, after dinner, thinking about the decision.\n\nAnd what does he have in his hands at that moment? A PDF.\n\nThe best version of the project is locked in a room he may never visit, and the version he can actually reach is the weakest one.\n\n## The lesson for developers\n\nThe technology is not the missing piece. Reach is. In my opinion, the question is not whether you can build an impressive digital twin, because you already can. It is whether the buyer on his sofa in another country can see the same truth as the buyer standing in your gallery.\n\nThis short comes from a full episode on what GTA 6 can teach off-plan developers. Listen at [/podcast/off-plan-vs-gta-6-212-gb-to-see-a-condo/](/podcast/off-plan-vs-gta-6-212-gb-to-see-a-condo/).",
+  "takeaways": [
+    "Game engines and digital twins are already used in real estate sales galleries.",
+    "These setups need powerful hardware and synced servers, and one station can cost tens of thousands of dollars.",
+    "Because of that, the most realistic version of a project stays in one room.",
+    "Many buyers live abroad and decide on their phone, often with only a PDF."
+  ],
+  "faq": [
+    [
+      "Do real estate sales galleries use game engines?",
+      "Yes. Many galleries run digital twins on game engines like Unreal, for example DAMAC in Dubai on a touchscreen in its gallery."
+    ],
+    [
+      "What is a digital twin in real estate?",
+      "It is a detailed digital model of a project that buyers can explore, moving around the building instead of looking at fixed renderings."
+    ],
+    [
+      "Why can buyers not see the digital twin from home?",
+      "These presentations usually need powerful local computers and large installations, so they run in the sales gallery rather than on a phone."
+    ]
+  ],
+  "written": "2026-12-14",
+  "source": "podcast transcript"
+}
