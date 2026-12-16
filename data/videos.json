@@ -5,17 +5,20 @@
     "date": "2026-12-15T22:03:35.000Z",
     "description": "River Rouge vs a modern data center campus: 100,000 workers vs around 300 jobs. #datacenter #ford #realestate",
     "short": true,
-    "detailTries": 1,
+    "detailTries": 2,
     "slug": "ford-built-a-city-data-centers-build-nothing"
   },
   {
     "id": "_e_Y-gWBhok",
     "title": "Walk Your Project Like Vice City",
     "date": "2026-12-15T15:05:40.000Z",
-    "description": "The game is the window, the real estate is the house. What developers can take from GTA 6. From TheRealFlow podcast, Episode 14. #gta6 #offplan #realestate",
+    "description": "The game is the window, the real estate is the house. What developers can take from GTA 6. From TheRealFlow podcast, Episode 14.",
     "short": true,
     "detailTries": 1,
-    "slug": "walk-your-project-like-vice-city"
+    "slug": "walk-your-project-like-vice-city",
+    "dateGuessed": false,
+    "seconds": 39,
+    "detailed": true
   },
   {
     "id": "kwSttVviGQc",
