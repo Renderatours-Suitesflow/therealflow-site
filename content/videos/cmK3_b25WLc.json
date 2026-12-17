@@ -1,0 +1,36 @@
+{
+  "title": "Where Do Data Centers Belong? Earth vs Space in 4 Simple Tests",
+  "seoTitle": "Where Data Centers Belong: Earth vs Space",
+  "description": "Should data centers sit next to homes or in orbit? Four simple tests, energy, water, land and neighbors, show where they belong and what is still unsolved.",
+  "answer": "Judged on four tests, energy, water, land and neighbors, a data center belongs far from homes. On Earth it shares the local grid, can use up to 5 million gallons of water a day and takes hundreds of acres near people. In orbit it runs on the sun and uses no water, no land and no neighborhood. Cooling in space is still not solved.",
+  "keywords": [
+    "where should data centers be built",
+    "data centers in space vs on earth",
+    "data center next to homes",
+    "space data centers"
+  ],
+  "body": "Every new data center raises the same quiet question for the people who live nearby: why here? In my opinion the fairest way to answer it is to stop arguing about technology and compare the two locations on the things a neighborhood actually feels.\n\n## The four tests that matter to a neighborhood\n\nWhen I compare a data center on Earth with one in orbit, I only use four tests:\n\n1. **Energy.** Where does the power come from, and who else depends on that source?\n2. **Water.** How much does it drink, and from which supply?\n3. **Land.** How much ground does it take, and what could have been built there instead?\n4. **Neighbors.** How many homes sit around it?\n\n## How a data center on Earth scores\n\nOn the ground, the power comes from the same grid that runs your home. The water can reach up to 5 million gallons a day for a large site, which is roughly what a town of 50,000 people uses. The land is measured in hundreds of acres, sometimes right next to a residential street. And the neighbors are thousands of households who never asked for it.\n\n## How a data center in orbit scores\n\nIn space, the energy comes from the sun. The water use is zero. The land use is zero. The neighbors are nobody. On these four tests, it is not a close contest.\n\n## What orbit still has to prove\n\nTo be honest, space is not a free pass. There is no air up there, so heat cannot simply blow away. It has to leave by radiation through very large panels, and engineers still have serious work to do. The approval also comes with long deadlines and open questions about debris and light in the night sky.\n\n## My answer to where they belong\n\nI think of it like choosing where to put the garbage dump: just outside the city walls, or somewhere near Jupiter. AI is going into every part of our lives, so these buildings will be built either way. The real question is where. If they go up, the land, the water and the power stay down here with the people who need them.\n\nThis clip comes from a longer conversation. Watch or listen to the full episode at [/podcast/off-plan-data-centers-go-to-space/](/podcast/off-plan-data-centers-go-to-space/).",
+  "takeaways": [
+    "The fairest way to judge a data center location is energy, water, land and neighbors.",
+    "A large data center on Earth can use up to 5 million gallons of water a day, like a town of 50,000.",
+    "A data center in orbit uses no water, no land and has no neighbors.",
+    "Cooling in space is still an open engineering problem because heat must leave by radiation.",
+    "The data centers will be built anyway, so the real question is where."
+  ],
+  "faq": [
+    [
+      "Where should data centers be built?",
+      "Ideally where they do not compete with homes for power, water and land. That is why moving them to orbit is being discussed seriously."
+    ],
+    [
+      "Is it bad to live next to a data center?",
+      "A large data center shares the local grid, can use millions of gallons of water a day and takes hundreds of acres, which is why most residents do not want one nearby."
+    ],
+    [
+      "What is the biggest problem with putting data centers in space?",
+      "Cooling. With no air, heat cannot blow away and must be radiated out through very large panels."
+    ]
+  ],
+  "written": "2026-12-16",
+  "source": "podcast transcript"
+}

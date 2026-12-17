@@ -1,0 +1,40 @@
+{
+  "title": "Why Elon Musk Wants Data Centers in Space: Sun, Cold and No Land",
+  "seoTitle": "Why Elon Musk Wants Data Centers in Space",
+  "description": "Why SpaceX wants to put data centers in orbit: constant sunlight, no water and no land, plus the honest problem of getting rid of heat with no air.",
+  "answer": "A data center needs three things: a lot of energy, cooling and land. In the right orbit the sun almost never sets, so there is power with no grid. There is no land to buy and no water to use. The honest catch is heat: with no air in space, heat cannot blow away and must be radiated out through very large panels.",
+  "keywords": [
+    "why data centers in space",
+    "Elon Musk data centers space",
+    "SpaceX data center satellites",
+    "cooling data centers in space"
+  ],
+  "body": "When people first hear that SpaceX wants to put data centers in orbit, they think it sounds crazy. I understand. But if you look at what a data center actually needs, the idea starts to make a lot of sense. Here is the logic, and the part that is still hard.\n\n## What every data center needs\n\nStrip it down and a data center needs three things:\n\n- **Energy**, in huge amounts, all day and all night.\n- **Cooling**, because the computers produce a lot of heat.\n- **Land**, to put the building somewhere.\n\nOn Earth, each of those puts it in competition with the people around it.\n\n## Why orbit solves the energy question\n\nIn the right orbit, the sun basically never sets. No clouds, no night and no grid. The plan approved in the United States puts each computer satellite between 500 and 1,000 kilometers above our heads, running AI on power that comes straight from the sun.\n\n## Why the cold sounds like an easy win\n\nThe background of space sits at around minus 455 degrees Fahrenheit. And there is no water involved, not one gallon. Compare that with the ground, where a large data center can use up to 5 million gallons a day. On paper, space looks like the perfect cooler.\n\n## The honest problem: heat has nowhere to go\n\nThis is where I want to be fair. Cold is not the same as cooling. In space there is no air, so heat cannot blow away the way it does from a fan or a cooling tower. It has to leave by radiation, through very large panels. Engineers still have a lot of work to do before this runs at scale.\n\n## Why I follow this as a real estate person\n\nEvery data center that goes up instead of next door is one less building taking power, water and land from a neighborhood. That is why I think this matters to anyone buying a home, not only to people in tech.\n\nThis clip comes from a longer conversation. Watch or listen to the full episode at [/podcast/off-plan-data-centers-go-to-space/](/podcast/off-plan-data-centers-go-to-space/).",
+  "takeaways": [
+    "A data center needs energy, cooling and land, and on Earth all three compete with people.",
+    "In the right orbit the sun almost never sets, so power comes without a grid.",
+    "Space data centers use no water, while a large Earth site can use up to 5 million gallons a day.",
+    "Cold space does not make cooling easy, because with no air heat must be radiated away.",
+    "Data centers in orbit would leave more power, water and land for homes."
+  ],
+  "faq": [
+    [
+      "Why does Elon Musk want data centers in space?",
+      "Because in the right orbit there is almost constant sunlight for power, no land to buy and no water needed, which are the biggest costs of a data center on Earth."
+    ],
+    [
+      "Is space cold enough to cool computers?",
+      "Space is extremely cold, but with no air the heat cannot blow away. It must be radiated out through large panels, which is still a hard engineering problem."
+    ],
+    [
+      "How high would space data centers orbit?",
+      "The approved plan places the computer satellites between 500 and 1,000 kilometers above the Earth."
+    ],
+    [
+      "Do data centers in space need water?",
+      "No. Unlike large data centers on Earth, which can use millions of gallons a day, an orbiting data center uses no water."
+    ]
+  ],
+  "written": "2026-12-16",
+  "source": "podcast transcript"
+}
