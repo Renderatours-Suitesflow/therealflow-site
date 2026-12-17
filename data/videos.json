@@ -1,9 +1,18 @@
 [
   {
+    "id": "cmK3_b25WLc",
+    "title": "Earth vs Space: Where Data Centers Belong",
+    "date": "2026-12-16T22:04:26.000Z",
+    "description": "Energy, water, land and neighbours, apple with apple: data centers on Earth vs in space. #datacenter #spacex #realestate",
+    "short": true,
+    "detailTries": 1,
+    "slug": "earth-vs-space-where-data-centers-belong"
+  },
+  {
     "id": "RofAxDR65Tc",
     "title": "Why Elon Wants Data Centers In Space",
     "date": "2026-12-16T15:05:10.000Z",
-    "description": "Energy, cooling and land: why space makes sense for data centers, and the honest problem with heat.",
+    "description": "Energy, cooling and land: why space makes sense for data centers, and the honest problem with heat. #datacenter #spacex #ai",
     "short": true,
     "dateGuessed": false,
     "seconds": 40,
